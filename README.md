@@ -10,6 +10,7 @@ As the tech stacks are becoming more and more complex and business is moving at 
 | ------------- | ------------- | ------------- | 
 | [All Day DevOps](https://www.alldaydevops.com) | https://alldaydevops.slack.com (official) | N/A |
 | [Azure Stack Blog]() | https://azurestackblog.slack.com (official) | N/A |
+| [Cloud Native DevOps](https://discord.com/channels/731218293699903571/754021205920710677/760644109441564703) | N/A | [Discord Server](https://discord.gg/9X4EqFtF) |
 | [CNCF](https://cncf.io) | https://slack.cncf.io/ (official) | N/A |
 | [Collabnix](https://www.collabnix.com) | https://launchpass.com/collabnix (Official) | [Official Discord](https://discord.gg/9YCEye6E4M) |
 | [Devtron](https://devtron.ai/) | N/A | https://discord.com/invite/jsRG5qx2gp (Official) |
